@@ -1,0 +1,17 @@
+ARRAYS 1
+ARRAY arr_txt 3 13 changed_first 5 data2 5 data3 
+FLISTS 1
+FLIST flist_txt 1 11 before_last 
+DLISTS 1
+DLIST dlist_txt 1 10 before_end 
+STACKS 1
+STACK stack_txt 4 6 latest 11 new_element 6 second 5 first 
+QUEUES 1
+QUEUE queue_txt 4 5 task2 5 task3 8 new_task 11 urgent_task 
+TREES 1
+TREE tree_txt 7 25 75 100 125 150 175 79787 
+HASH_CHAINS 2
+HASH_CHAIN h1 5 8 6 cherry 30 11 abragadabra 1337 5 apple 10 10 elderberry 50 4 date 40 
+HASH_CHAIN hchain_txt 6 8 6 cherry 30 11 abragadabra 1337 5 apple 10 10 elderberry 50 4 date 40 9 eskalibur 228 
+HASH_OAS 1
+HASH_OA hoa_txt 4 12 5 delta 4000 5 alpha 1000 7 epsilon 5000 5 gamma 3000 
